@@ -1,0 +1,12 @@
+modelo\Proveedor.class
+servlet\ClienteControlador.class
+dao\MovimientoDAO.class
+servlet\ProveedorControlador.class
+servlet\ProductoControlador.class
+modelo\Cliente.class
+modelo\Producto.class
+dao\ClienteDAO.class
+dao\ProductoDAO.class
+modelo\Movimiento.class
+conexion\Conexion.class
+dao\ProveedorDAO.class
