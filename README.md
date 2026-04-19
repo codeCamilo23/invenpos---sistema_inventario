@@ -4,22 +4,20 @@ Este es un sistema de inventario en el cual podrás insertar datos de clientes, 
 
 ---
 
-## 🚀 Funcionalidades
+Funcionalidades
 
-- 📦 Gestión de productos (crear, editar, eliminar, listar)
-- 👤 Gestión de clientes
-- 🚚 Gestión de proveedores
-- 🔍 Búsqueda y filtrado de información
-- 📊 Organización de datos para control de inventario
+- Gestión de productos (crear, editar, eliminar, listar)
+- Gestión de clientes
+- Gestión de proveedores
+
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+ Tecnologías utilizadas
 
 - Java
 - MySQL
 - HTML, CSS, JavaScript
-- :contentReference[oaicite:1]{index=1}
 
 ---
 
